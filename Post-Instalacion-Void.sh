@@ -15,9 +15,10 @@ flatpak remote-add --if-not-exists flathub https://dl.flathub.org/repo/flathub.f
 sudo xbps-install kitty steam telegram-desktop strawberry obs libresprite kdenlive filezilla virt-manager qemu krita vlc
 
 # Desde Flatpak :
+flatpak remote-add --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo
+flatpak install  discord vscodium obsidian retroarch portproton protonplus Sober gearlever rnote gimp nicotine transmission flatseal org.kde.Platform/x86_64/6.10
 flatpak remote-add --user --if-not-exists freesmlauncher https://flatpak.freesmlauncher.org/freesmlauncher.flatpakrepo
 flatpak install --user freesmlauncher org.freesmlauncher.FreesmLauncher
-flatpak install discord vscodium obsidian retroarch portproton protonplus Sober gearlever rnote gimp nicotine transmission flatseal
 
 # Librerias y Drivers de 32-bits de Steam :
 sudo xbps-install -Syu libgcc-32bit libstdc++-32bit libdrm-32bit libglvnd-32bit mesa-dri-32bit mesa-vulkan-intel mesa-vulkan-intel-32bit vulkan-loader-32bit
@@ -30,9 +31,6 @@ sudo ln -s /etc/sv/libvirt /var/service/
 sudo ln -s /etc/sv/virt* /var/service/
 
 #==INSTALA-COSAS==#
-# Instala OpenCode :
-curl -fsSL https://opencode.ai/install | bash
-
 # Instala Katifetch
 git clone https://github.com/ximimoments/katifetch
 cd katifetch/
@@ -56,4 +54,4 @@ fisher install IlanCosman/tide@v6
 EOF
 
 # Avisa de la existencia de mis apps en AppImage
-echo "No olvides instalar las apps : Osu! y Lynx-Share desde AppImage"
+echo "No olvides instalar Osu! desde AppImage"
